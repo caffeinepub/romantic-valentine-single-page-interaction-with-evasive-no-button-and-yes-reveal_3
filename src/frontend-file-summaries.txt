@@ -1,0 +1,9 @@
+{
+  "frontend/src/App.tsx": "Main app component that manages state between the Valentine prompt and success views, with a romantic gradient background.",
+  "frontend/src/components/ValentinePrompt.tsx": "Valentine question component with Yes/No buttons, where the No button uses evasive behavior and includes decorative floating hearts.",
+  "frontend/src/components/ValentineSuccess.tsx": "Success state component displaying \"Good choice\" message with the meme image and celebratory decorations.",
+  "frontend/src/hooks/useEvasiveNoButton.ts": "Custom hook that calculates safe positions for the No button to evade pointer/touch interactions while avoiding overlap with other UI elements, with nullable ref types to match React's useRef behavior.",
+  "frontend/src/index.css": "Global styles with romantic pink/rose OKLCH color palette for light and dark modes, plus custom animation delays.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with romantic theme tokens and custom border radius for the Valentine's design.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file as no backend queries are needed for this frontend-only application."
+}

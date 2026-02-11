@@ -1,0 +1,32 @@
+{
+  "kind": "build_request",
+  "title": "Rebuild Valentine surprise page (no functional changes)",
+  "priority": "normal",
+  "requirements": [],
+  "constraints": [
+    "Use English for all user-facing text.",
+    "Keep the app as a simple, single-purpose Valentine prompt with exactly two prominent options: “Yes” and “No”.",
+    "Maintain the evasive “No” button behavior on both desktop (pointer proximity) and mobile (touchstart/touch proximity).",
+    "On “Yes”, show the success state with the message “Good choice” and render the meme image as a static asset from frontend/public/assets/generated (do not serve images through the backend).",
+    "Do not edit any frontend paths listed as immutable in SYSTEM_CONTEXT."
+  ],
+  "nonGoals": [
+    "Add additional pages, navigation, or any features beyond the Valentine prompt and success reveal.",
+    "Add or require any third-party authentication beyond Internet Identity (not needed for this app).",
+    "Introduce backend persistence or data models (backend can remain unused for this app)."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}
